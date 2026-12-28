@@ -184,6 +184,11 @@ Odsek 5 ohraničuje ochranu v čase: ak prípravný výbor do uplynutia 180 dní
 
 Príklad: Prípravný výbor oznámi 1. marca začatie zbierania podpisov pre stranu „Občianska voľba“. Ak 10. mája iný prípravný výbor podá návrh na registráciu strany s rovnakým názvom, ministerstvo o ňom nerozhodne, kým trvá ochrana prvého oznámenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/1/2021](https://obcan.justice.sk/content/public/item/691df3ab-758e-4b61-8970-af8dee86acfb) — 24. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-1-2021.md)
+  > „V tejto súvislosti však Najvyšší správny súd Slovenskej republiky akcentuje, že predmetom prerokúvanej veci nie je súdny prieskum rozhodnutia žalovaného o odmietnutí registrácie politickej strany podľa § 375 ods. 2 SSP, ale podanou žalobou sa žalobca domáha odstránenia nečinnosti žalovaného pri procese zverejňovania oznámenia prípravného výboru na webovom sídle žalovaného v zmysle § 6a ods. 3 zákona č. 85/2005 Z.z. o politických stranách a politických hnutiach. Skutočnosť, že sa žalobca podanou žalobou domáha odstránenia nečinnosti žalovaného pri zverejňovaní oznámenia prípravného výboru, nemožno stotožňovať s konaním vo veciach registrácie politických strán, keďže namietaným postupom žalovaného nedošlo k vydaniu rozhodnutia o odmietnutí registrácie politickej strany.“
+
 ### § 7 — Konanie o registrácii strany
 
 **Znenie predpisu:**

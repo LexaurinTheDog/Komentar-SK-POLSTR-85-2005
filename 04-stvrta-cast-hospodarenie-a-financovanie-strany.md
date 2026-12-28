@@ -538,6 +538,14 @@ Pri niektorých deliktoch (ods. 2 až 5) možno pokutu ukladať opakovane, ak pr
 
 Príklad: Strana prijme dar 2 000 eur bez písomnej zmluvy. Štátna komisia jej uloží pokutu 4 000 eur podľa ods. 10, ak sa o porušení dozvie do dvoch rokov a od prijatia daru neuplynuli tri roky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/2/2018](https://obcan.justice.sk/content/public/item/f856efa4-9a06-4c2d-af22-6f6a917603bc) — 17. 4. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-2-2018.md)
+  > „S poukazom na § 31 ods. 5 zákona č. 85/2005 Z. z., podľa ktorého štátna komisia uloží strane pokutu v sume dvojnásobku príjmu z daru alebo z iného bezodplatného plnenia, ak strana prijala dar alebo iné bezodplatné plnenie v rozpore s týmto zákonom, vyhodnotil kasačný súd ako nedôvodnú námietku sťažovateľa, že politická strana nemôže byť sankcionovaná za samotné prijatie daru, ale až za nevrátenie daru, ktorý prijala v zákonom nedovolenej forme, resp. za jeho nepoukázanie na príjmový účet štátneho rozpočtu v zákonom určenej lehote.“
+  >
+  > „Zákon č. 85/2005 Z. z. v § 31 ods. 5 kogentne upravuje spôsob určenia výšky sankcie tak, že táto sa odvíja úmerne od výšky prijatého daru v rozpore so zákonom.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia; pokuta vo výške dvojnásobku príjmu z daru prijatého v rozpore so zákonom je v aktuálnom znení upravená v § 31 ods. 10.
+
 ### § 32
 
 **Znenie predpisu:**
